@@ -1,0 +1,15 @@
+# Archivos de Python
+__pycache__/
+*.pyc
+
+# El ejecutable y archivos de construcción
+dist/
+build/
+*.spec
+
+# Tus videos de prueba
+*.mp4
+
+# Entornos virtuales
+venv/
+env/
